@@ -21,14 +21,14 @@ stages:
         packageType: 'sdk'
         version: '10.x'
 
-    - script: dotnet restore EmployeeAPI/EmployeeAPI.csproj
-      displayName: 'Restore'
+    - script: dotnet restore EmployeeAPI.csproj
+  displayName: 'Restore'
 
-    - script: dotnet build EmployeeAPI/EmployeeAPI.csproj --configuration $(buildConfiguration) --no-restore
-      displayName: 'Build'
+- script: dotnet build EmployeeAPI.csproj --configuration $(buildConfiguration) --no-restore
+  displayName: 'Build'
 
-    - script: dotnet publish EmployeeAPI/EmployeeAPI.csproj -c Release -o $(Build.ArtifactStagingDirectory)
-      displayName: 'Publish'
+- script: dotnet publish EmployeeAPI.csproj --configuration $(buildConfiguration) -o $(Build.ArtifactStagingDirectory)
+  displayName: 'Publish'
 
     - task: PublishBuildArtifacts@1
       inputs:
