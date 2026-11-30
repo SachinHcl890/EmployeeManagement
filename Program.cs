@@ -19,4 +19,7 @@ app.UseAuthorization();
 
 app.MapControllers();
 
+// Default homepage
+app.MapGet("/", () => "Welcome to Vivek Employee API!");
+
 app.Run();

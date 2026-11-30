@@ -31,3 +31,7 @@
 /Users/vivekpathak/Desktop/EmployeeManagement/EmployeeAPI/obj/Debug/net10.0/EmployeeAPI.pdb
 /Users/vivekpathak/Desktop/EmployeeManagement/EmployeeAPI/obj/Debug/net10.0/EmployeeAPI.genruntimeconfig.cache
 /Users/vivekpathak/Desktop/EmployeeManagement/EmployeeAPI/obj/Debug/net10.0/ref/EmployeeAPI.dll
+/Users/vivekpathak/Desktop/EmployeeManagement/EmployeeAPI/bin/Debug/net10.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/vivekpathak/Desktop/EmployeeManagement/EmployeeAPI/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/vivekpathak/Desktop/EmployeeManagement/EmployeeAPI/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/vivekpathak/Desktop/EmployeeManagement/EmployeeAPI/obj/Debug/net10.0/EmployeeAPI.sourcelink.json
